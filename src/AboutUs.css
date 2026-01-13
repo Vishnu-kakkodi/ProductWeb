@@ -1,0 +1,157 @@
+.au-root {
+  min-height: 100vh;
+  width: 100%;
+  background: #f3f4f6;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.au-card {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 36px 40px 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(229, 231, 235, 0.9);
+}
+
+/* Header */
+.au-header {
+  margin-bottom: 28px;
+}
+
+.au-tag {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7280;
+  background: #e5e7eb;
+  border-radius: 999px;
+  padding: 4px 10px;
+  margin-bottom: 10px;
+}
+
+.au-title {
+  font-size: 30px;
+  margin: 0 0 8px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.au-subtitle {
+  font-size: 15px;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* Sections */
+.au-section {
+  margin-bottom: 28px;
+}
+
+.au-section-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.au-section-subtitle {
+  font-size: 17px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.au-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+/* Grid layout for some sections */
+.au-section-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.5fr);
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .au-card {
+    padding: 26px 18px 22px;
+  }
+
+  .au-section-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* List styles */
+.au-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.au-list-pill {
+  list-style: none;
+  margin-left: 0;
+  margin-top: 8px;
+}
+
+.au-list-pill li {
+  display: inline-block;
+  font-size: 13px;
+  padding: 5px 12px;
+  margin: 4px 6px 4px 0;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* Highlight box */
+.au-highlight-box {
+  border-radius: 14px;
+  padding: 16px 16px 14px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.au-highlight-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Links */
+.au-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.au-link:hover {
+  color: #1d4ed8;
+}
+
+/* Footer */
+.au-footer {
+  border-top: 1px solid #e5e7eb;
+  margin-top: 16px;
+  padding-top: 12px;
+  font-size: 14px;
+  color: #6b7280;
+  text-align: center;
+}
